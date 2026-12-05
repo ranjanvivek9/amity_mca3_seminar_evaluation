@@ -1,0 +1,11 @@
+File,Rule,Expected signal
+ComplexityAndLength.java,HIGH_COMPLEXITY,Nine if decisions plus base score reach configured complexity threshold of ten
+ComplexityAndLength.java,LONG_METHOD,Long calculation method exceeds configured line threshold
+SecurityPatterns.java,HARDCODED_SECRET,Sensitive field name with non-placeholder string literal
+SecurityPatterns.java,SQL_STRING_CONCAT,SQL expression appears in a concatenated string
+SecurityPatterns.java,COMMAND_EXEC,Runtime process execution call
+SecurityPatterns.java,WEAK_DIGEST,MD5 message digest requested
+ControlFlowPatterns.java,DEEP_NESTING,More than four levels of control-flow nesting
+ControlFlowPatterns.java,EMPTY_CATCH,Empty catch block
+ControlFlowPatterns.java,BROAD_CATCH,Catch clause catches Exception
+ControlFlowPatterns.java,CONSOLE_OUTPUT,System.out or System.err call

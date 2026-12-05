@@ -1,0 +1,14 @@
+build/
+reports/generated/
+*.log
+.DS_Store
+
+
+# IDE metadata
+.idea/
+.vscode/
+*.iml
+
+# Packaged application
+*.jar
+
