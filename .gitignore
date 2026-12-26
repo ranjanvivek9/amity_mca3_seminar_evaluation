@@ -12,3 +12,4 @@ reports/generated/
 # Packaged application
 *.jar
 
+report/
